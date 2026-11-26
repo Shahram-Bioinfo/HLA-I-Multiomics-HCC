@@ -1,14 +1,16 @@
 # HLA-I Multiomics Analysis in HCC
 
-![header](doc/header.png)
-[![DOI](https://zenodo.org/badge/1200352013.svg)](https://doi.org/10.5281/zenodo.19482655)
-## 📄 Associated Manuscript
+![Project header](doc/header.png)
 
-This repository contains the analysis code for the study:
+[![Code DOI](https://zenodo.org/badge/1200352013.svg)](https://doi.org/10.5281/zenodo.19482655)
 
-**"HLA Class I Expression and Ratios as Diagnostic and Predictive Biomarkers in Hepatocellular Carcinoma: A Multi-Omics Study"**
+## 📄 Associated Publication
 
-🟡 Currently under publication in *Heliyon*.
+This repository contains the analysis code for the following study:
+
+Aliyari, S., Salehi, Z., Norouzi-Beirami, M. H., Brors, B., & Kavousi, K. (2026).  
+[HLA class I expression and ratios as diagnostic and predictive biomarkers in hepatocellular carcinoma: A multi-omics study](https://doi.org/10.1016/j.heliyon.2026.e45617).  
+*Heliyon*, 12(17), e45617.
 
 ---
 
