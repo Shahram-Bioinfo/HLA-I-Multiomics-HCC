@@ -2,7 +2,7 @@
 
 ![Project header](doc/header.png)
 
-[![Code DOI](https://zenodo.org/badge/1200352013.svg)](https://doi.org/10.5281/zenodo.19482655)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19482655.svg)](https://doi.org/10.5281/zenodo.19482655)
 
 ## 📄 Associated Publication
 
